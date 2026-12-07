@@ -54,3 +54,16 @@ verify_conservation([9, 7, 6, 5, 4, 3, 2], shards)  # 总量守恒
 
 - **保存价值**：洛书是「守衡不变量」最古老的可验证样本——纵横斜皆十五的约束使任何单点篡改必然全局现形，是校验器、账本完整性、分片守恒等工程范式的天然教材。
 - **利用方案**：①幻方校验器可作 eval 基线的最小被测对象；②布局分片可直接服务任务调度与数据分片的均衡需求；③与 taiji（守衡序列）、hetu（图谱生成）构成数理谱三件套，共享守恒语义。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
