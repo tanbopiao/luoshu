@@ -1,5 +1,7 @@
 # 洛书 · 九宫之祖（luoshu）
 
+[中文](README.md) | English
+
 太玄数理谱单算子仓：`luoshu` 及其全量用例。谱系见 [daotong-ops 总仓](https://github.com/tanbopiao/daotong-ops)。
 
 **体系锚**：Ω₀⊂⊙∞⊂Ω｜DID-BR-000002
