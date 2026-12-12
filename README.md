@@ -2,6 +2,7 @@
 
 [中文](README.md) | English
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 太玄数理谱单算子仓：`luoshu` 及其全量用例。谱系见 [daotong-ops 总仓](https://github.com/tanbopiao/daotong-ops)。
 
 **体系锚**：Ω₀⊂⊙∞⊂Ω｜DID-BR-000002
@@ -75,3 +76,15 @@ verify_conservation([9, 7, 6, 5, 4, 3, 2], shards)  # 总量守恒
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is luoshu?**
+洛书 · 九宫之祖（luoshu） (luoshu) — luoshu 把「守衡」范式做成两个最小可验证算子：. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
